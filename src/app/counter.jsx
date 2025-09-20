@@ -1,5 +1,3 @@
-import React from 'react';
-
 export default function Counter ({ value, onIncrement, onDecrement }) {
   return (
     <div className="flex items-center gap-1">
