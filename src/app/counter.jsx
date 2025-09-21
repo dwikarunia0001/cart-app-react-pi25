@@ -8,10 +8,10 @@ export default function Counter ({ value, onIncrement, onDecrement }) {
       >
         -
       </button>
-      <span className="text-white font-semibold w-6 text-center">{value}</span>
+      <span className="text-[#ff6fa2] font-semibold w-6 text-center">{value}</span>
       <button
         onClick={onIncrement}
-        className="w-8 h-8 bg-white text-red-500 border border-red-500 rounded font-bold text-sm hover:bg-red-50 transition"
+        className="w-8 h-8 bg-white text-[#6ecbff] border border-red-500 rounded font-bold text-sm hover:bg-red-50 transition"
         aria-label="Increase quantity"
       >
         +

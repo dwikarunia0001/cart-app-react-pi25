@@ -1,12 +1,12 @@
 export default function Navbar({ totalItems }) {
   return (
-    <nav className="bg-black py-4 px-6 flex justify-between items-center border-b-2 border-blue-500 shadow-md">
-      <h1 className="text-xl font-bold text-blue-500">MyStore</h1>
+    <nav className="bg-[#ff6fa2] py-4 px-6 flex justify-between items-center border-b-2 border-[#6ecbff] shadow-md">
+      <h1 className="text-xl font-bold text-white">MyStore</h1>
       <div className="relative">
         {/* Icon Keranjang */}
         <svg
           xmlns="http://www.w3.org/2000/svg"
-          className="h-6 w-6 text-blue-500"
+          className="h-6 w-6 text-white"
           fill="none"
           viewBox="0 0 24 24"
           stroke="currentColor"
